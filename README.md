@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/AIMarketplaceCloud/openclaw-aimarketplace/main/assets/banner.png" alt="AI Marketplace: one API key for open-weights models" width="100%">
+
 # AI Marketplace — API examples
 
 One OpenAI-compatible API for DeepSeek, GLM, Kimi and Qwen models.
@@ -11,16 +13,21 @@ One OpenAI-compatible API for DeepSeek, GLM, Kimi and Qwen models.
 
 ## Models and prices
 
-US dollars per 1 million tokens, as of 24 December 2026. Current list: https://app.aimarketplace.cloud/info/models.html
+US dollars per 1 million tokens, as of 1 January 2027. Current list: https://app.aimarketplace.cloud/info/models.html
 
 | Model ID | Input | Output |
 | --- | --- | --- |
-| `deepseek-v4.1-flash` | 0.09 | 0.36 |
-| `deepseek-v4.1-flash-abliterated` | 0.12 | 0.45 |
-| `glm-5.3-flash` | 0.09 | 0.47 |
-| `glm-5.3-abliterated` | 1.00 | 2.00 |
-| `kimi-k3.1-pro-abliterated` | 2.00 | 4.00 |
-| `qwen4-35b-abliterated` | 0.06 | 0.20 |
+| `deepseek-v4.1-flash` | 0.11 | 0.42 |
+| `glm-5.3-flash` | 0.12 | 0.50 |
+| `kimi-k3.1-pro` | 0.65 | 3.95 |
+| `qwen3.8-27b` | 0.20 | 1.80 |
+| `minimax-m4` | 0.79 | 3.05 |
+| `ergo-1.0` | 0.89 | 2.00 |
+| `deepseek-v4.1-flash-abliterated` | 0.37 | 1.45 |
+| `glm-5.3-abliterated` | 0.92 | 2.60 |
+| `glm-5.3-flash-abliterated` | 0.39 | 1.55 |
+| `kimi-k3.1-pro-abliterated` | 2.75 | 5.50 |
+| `qwen4-35b-abliterated` | 0.39 | 2.35 |
 
 All models are subject to the same [acceptable use rules](https://app.aimarketplace.cloud/user-agreement).
 
@@ -42,7 +49,7 @@ If you already use an OpenAI SDK, change only the base URL, key and model name.
 
 ## Common questions
 
-**Where can I get a DeepSeek, GLM, Kimi or Qwen API key?** Sign up at https://app.aimarketplace.cloud/sign-up. One key works for all six models.
+**Where can I get a DeepSeek, GLM, Kimi or Qwen API key?** Sign up at https://app.aimarketplace.cloud/sign-up. One key works for all models in the table.
 
 **Is it OpenAI-compatible?** Yes, for chat completions.
 
