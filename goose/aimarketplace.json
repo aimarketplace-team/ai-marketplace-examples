@@ -1,0 +1,102 @@
+{
+  "name": "aimarketplace",
+  "engine": "openai",
+  "display_name": "AI Marketplace",
+  "description": "Ordinary and abliterated open-weights models with one key",
+  "api_key_env": "AIMARKETPLACE_API_KEY",
+  "base_url": "https://app.aimarketplace.cloud/v1/chat/completions",
+  "models": [
+    {
+      "name": "deepseek-v4.1-flash",
+      "context_limit": 1048576,
+      "input_token_cost": 1.1e-07,
+      "output_token_cost": 4.2e-07,
+      "cache_read_token_cost": 1.6e-08,
+      "reasoning": true
+    },
+    {
+      "name": "glm-5.3-flash",
+      "context_limit": 1048576,
+      "input_token_cost": 1.2e-07,
+      "output_token_cost": 5e-07,
+      "cache_read_token_cost": 4.9e-08,
+      "reasoning": true
+    },
+    {
+      "name": "kimi-k3.1-pro",
+      "context_limit": 1048576,
+      "input_token_cost": 6.5e-07,
+      "output_token_cost": 3.95e-06,
+      "cache_read_token_cost": 1.6e-07,
+      "reasoning": true
+    },
+    {
+      "name": "qwen3.8-27b",
+      "context_limit": 262144,
+      "input_token_cost": 2e-07,
+      "output_token_cost": 1.8e-06,
+      "cache_read_token_cost": 3e-08,
+      "reasoning": true
+    },
+    {
+      "name": "minimax-m4",
+      "context_limit": 1000000,
+      "input_token_cost": 7.9e-07,
+      "output_token_cost": 3.05e-06,
+      "cache_read_token_cost": 4.9e-08,
+      "reasoning": true
+    },
+    {
+      "name": "ergo-1.0",
+      "context_limit": 1048576,
+      "input_token_cost": 8.9e-07,
+      "output_token_cost": 2e-06,
+      "cache_read_token_cost": 2.9e-08,
+      "reasoning": false
+    },
+    {
+      "name": "deepseek-v4.1-flash-abliterated",
+      "context_limit": 1048576,
+      "input_token_cost": 3.7e-07,
+      "output_token_cost": 1.45e-06,
+      "cache_read_token_cost": 2.5e-08,
+      "reasoning": true
+    },
+    {
+      "name": "glm-5.3-abliterated",
+      "context_limit": 1048576,
+      "input_token_cost": 9.2e-07,
+      "output_token_cost": 2.6e-06,
+      "cache_read_token_cost": 2.33e-07,
+      "reasoning": true
+    },
+    {
+      "name": "glm-5.3-flash-abliterated",
+      "context_limit": 1048576,
+      "input_token_cost": 3.9e-07,
+      "output_token_cost": 1.55e-06,
+      "cache_read_token_cost": 1.3e-07,
+      "reasoning": true
+    },
+    {
+      "name": "kimi-k3.1-pro-abliterated",
+      "context_limit": 1048576,
+      "input_token_cost": 2.75e-06,
+      "output_token_cost": 5.5e-06,
+      "cache_read_token_cost": 2.7e-07,
+      "reasoning": true
+    },
+    {
+      "name": "qwen4-35b-abliterated",
+      "context_limit": 1048576,
+      "input_token_cost": 3.9e-07,
+      "output_token_cost": 2.35e-06,
+      "cache_read_token_cost": 1.2e-08,
+      "reasoning": true
+    }
+  ],
+  "supports_streaming": true,
+  "requires_auth": true,
+  "dynamic_models": false,
+  "model_doc_link": "https://app.aimarketplace.cloud/marketplace/en/models.html"
+}
